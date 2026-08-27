@@ -1,0 +1,7 @@
+{
+	"name": "StatsPills",
+	"description": "Adds two purchasable pills which permanently slow down how fast you get hungry and tired..",
+	"version_number": "1.0.0",
+	"dependencies": ["NynrahGhost-Fusion-0.8108.3"],
+	"website_url": "https://github.com/typlosion14/StatsPills"
+}

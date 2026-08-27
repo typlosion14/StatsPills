@@ -15,6 +15,9 @@
 # --- Fichier projet Unreal (necessaire pour ouvrir le projet) ---
 !VotV.uproject
 
+# --- Assets Thunderstore (packaging du mod) ---
+!ThunderstoreAssets/
+
 # --- Seul Content/Mods est versionne ---
 !Content/
 Content/*

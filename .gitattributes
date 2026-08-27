@@ -5,3 +5,5 @@
 *.umap   binary
 *.upk    binary
 *.udk    binary
+*.pak    binary
+*.png    binary
