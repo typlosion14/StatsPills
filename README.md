@@ -86,3 +86,6 @@ Editor. Players do not need any of it.
 | `PrimaryAssetLabel` | Packaging label (mod chunk) |
 | `_Content/main/datatables/_list_props` | Item definitions (display name, description, mesh) |
 | `_Content/main/datatables/_list_store` | Shop entries and prices (350 each) |
+
+## Credits
+Pill model from [akidcalledvoid](https://www.cgtrader.com/designers/akidcalledvoid?utm_source=credit&utm_source=credit_item_page)
